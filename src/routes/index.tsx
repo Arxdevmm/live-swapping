@@ -126,7 +126,7 @@ function Index() {
     <main className="min-h-screen bg-background text-foreground">
       <div className="mx-auto max-w-6xl px-5 py-10 md:py-14">
         <header className="mb-10" hidden={!!session}>
-          <img src={artesysLogo} alt="Artesys-DLC" width={1418} height={296} className="h-10 w-auto md:h-12" />
+          <img src={artesysLogo} alt="Artesys-DLC" width={1405} height={294} className="h-10 w-auto md:h-12" />
           <h1 className="mt-3 font-display text-4xl font-bold leading-tight md:text-6xl">
             Be someone else, <span className="text-gradient">somewhere else.</span>
           </h1>
